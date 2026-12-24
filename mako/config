@@ -1,0 +1,35 @@
+font=Hack 16
+
+background-color=#000000
+text-color=#ffffff
+
+border-size=1
+border-color=#772828
+border-radius=0
+
+width=380
+height=120
+
+padding=12
+margin=8
+
+outer-margin=8
+anchor=top-right
+
+icons=1
+max-icon-size=48
+
+default-timeout=5000
+ignore-timeout=0
+
+progress-color=over #772828
+
+[urgency=low]
+border-color=#555555
+
+[urgency=normal]
+border-color=#772828
+
+[urgency=high]
+border-color=#ff5555
+default-timeout=0
