@@ -1,0 +1,44 @@
+window#osd {
+    background-color: #000000;
+    border: 1px solid #772828;
+    border-radius: 0;
+    padding: 8px 14px;
+}
+
+window#osd #container {
+    margin: 4px;
+}
+
+window#osd image {
+    opacity: 0;
+    min-width: 0;
+    min-height: 0;
+}
+
+window#osd label {
+    color: #ffffff;
+    font-family: Hack;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+window#osd progressbar {
+    min-height: 4px;
+    border: none;
+    border-radius: 0;
+    background-color: #1a1a1a;
+}
+
+window#osd trough {
+    min-height: 4px;
+    border: none;
+    border-radius: 0;
+    background-color: #1a1a1a;
+}
+
+window#osd progress {
+    min-height: 4px;
+    border: none;
+    border-radius: 0;
+    background-color: #772828;
+}
