@@ -1,0 +1,172 @@
+{
+  "default": {
+    "fg": "#eeeeee",
+    "bg": "#000000"
+  },
+  "success": {
+    "fg": "#aa5555"
+  },
+  "danger": {
+    "fg": "#ff3333"
+  },
+  "warning": {
+    "fg": "#cc6666"
+  },
+  "conflict": {
+    "fg": "#dd4444"
+  },
+  "border": {
+    "fg": "#772828"
+  },
+  "tabs": {
+    "active": {
+      "fg": "#ffffff",
+      "bg": "#000000",
+      "bold": true
+    },
+    "inactive": {
+      "fg": "#777777",
+      "bg": "#000000"
+    }
+  },
+  "sidebar": {
+    "header": {
+      "fg": "#cc5555",
+      "bold": true
+    },
+    "selected": {
+      "fg": "#ffffff",
+      "bg": "#4d1515"
+    }
+  },
+  "dialog": {
+    "selected": {
+      "fg": "#ffffff",
+      "bg": "#772828"
+    },
+    "muted": {
+      "fg": "#777777"
+    }
+  },
+  "editor": {
+    "lineNumber": {
+      "fg": "#555555"
+    },
+    "indentGuide": {
+      "fg": "#1c1010"
+    },
+    "activeLine": {
+      "bg": "#100505"
+    },
+    "selection": {
+      "bg": "#4d1515"
+    },
+    "searchMatch": {
+      "bg": "#aa3333",
+      "fg": "#ffffff"
+    },
+    "searchActive": {
+      "bg": "#ff3333",
+      "fg": "#ffffff"
+    },
+    "bracketColors": [
+      "#ff5555",
+      "#cc7777",
+      "#aa3333"
+    ]
+  },
+  "menu": {
+    "active": {
+      "fg": "#ffffff",
+      "bg": "#772828",
+      "bold": true
+    }
+  },
+  "diff": {
+    "added": {
+      "bg": "#101a10"
+    },
+    "deleted": {
+      "bg": "#250909"
+    },
+    "modified": {
+      "bg": "#241010"
+    }
+  },
+  "scrollbar": {
+    "fg": "#772828",
+    "bg": "#080808"
+  },
+  "syntax": {
+    "comment": {
+      "fg": "#666666",
+      "italic": true
+    },
+    "string": {
+      "fg": "#cc7777"
+    },
+    "keyword": {
+      "fg": "#ff5555",
+      "bold": true
+    },
+    "number": {
+      "fg": "#dd8888"
+    },
+    "operator": {
+      "fg": "#cc4444"
+    },
+    "function": {
+      "fg": "#ffffff"
+    },
+    "type": {
+      "fg": "#dd7777"
+    },
+    "builtin": {
+      "fg": "#aa5555"
+    },
+    "variable": {
+      "fg": "#eeeeee"
+    },
+    "punctuation": {
+      "fg": "#aaaaaa"
+    },
+    "tag": {
+      "fg": "#ff4444"
+    },
+    "attribute": {
+      "fg": "#cc7777"
+    },
+    "control": {
+      "fg": "#ff3333",
+      "bold": true
+    },
+    "constant": {
+      "fg": "#dd6666"
+    },
+    "parameter": {
+      "fg": "#dddddd"
+    },
+    "property": {
+      "fg": "#bb6666"
+    }
+  },
+  "terminal": {
+    "black": "#000000",
+    "red": "#772828",
+    "green": "#553333",
+    "yellow": "#885555",
+    "blue": "#442222",
+    "magenta": "#883333",
+    "cyan": "#995555",
+    "white": "#aaaaaa",
+    "brightBlack": "#555555",
+    "brightRed": "#ff3333",
+    "brightGreen": "#aa7777",
+    "brightYellow": "#cc8888",
+    "brightBlue": "#aa5555",
+    "brightMagenta": "#dd5555",
+    "brightCyan": "#cc7777",
+    "brightWhite": "#ffffff",
+    "selection": "#772828"
+  }
+}

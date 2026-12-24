@@ -1,0 +1,18 @@
+{
+  "sidebarWidth": 30,
+  "sidebarHidden": true,
+  "panelHeight": 15,
+  "panelWidth": 60,
+  "recentFolders": [
+    "/home/user"
+  ],
+  "recentCommands": [
+    "theme.switch",
+    "plugin.showPanel"
+  ],
+  "languageToolsFound": [
+    "clang-format",
+    "clangd",
+    "gopls"
+  ]
+}
