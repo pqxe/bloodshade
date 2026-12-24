@@ -32,5 +32,6 @@ swayosd
 torbrowser-launcher
 ttf-hack
 ttt-bin
+thunar
 wl-clipboard
 xwayland-satellite
